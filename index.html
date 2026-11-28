@@ -1,50 +1,104 @@
-<html>
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-    <meta charset="utf-8">
-    <title>test</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bientôt disponible</title>
+  <meta name="description" content="Un nouveau site arrive bientôt.">
+  <meta name="robots" content="noindex">
+  <style>
+    :root {
+      --bg: #0f1419;
+      --fg: #f2efe9;
+      --muted: #9aa3ad;
+      --accent: #ff7a45;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f4ee;
+        --fg: #1b1f24;
+        --muted: #636b74;
+        --accent: #e5531a;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      overflow: hidden;
+    }
+    .glow {
+      position: fixed;
+      inset: auto -10% -35% -10%;
+      height: 60vh;
+      background: radial-gradient(ellipse at center, var(--accent) 0%, transparent 65%);
+      opacity: .18;
+      filter: blur(40px);
+      pointer-events: none;
+    }
+    main {
+      position: relative;
+      max-width: 36rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      font-size: .8rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    .dot {
+      width: .55rem;
+      height: .55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.6); opacity: .4; }
+    }
+    h1 {
+      font-size: clamp(2.4rem, 8vw, 4.2rem);
+      line-height: 1.05;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      margin-bottom: 1.25rem;
+    }
+    h1 span { color: var(--accent); }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .line {
+      width: 3rem;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin: 2rem auto 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot { animation: none; }
+    }
+  </style>
 </head>
 <body>
-    <h1>Ajouter une série</h1>
-    
-    <form name="insertion"  method="post">
-        <fieldset>
-            <h2>Informations obligatoires :</h2>
-            <p>Nom de la série :</p>
-            <div class="search-wrapper">
-                <input name="nom" id="nom-input" type="text" placeholder="Nom" required autocomplete="off">
-                <ul id="insert-suggestions" class="suggestions-list" hidden></ul>
-            </div>
-            <div id="insert-hint"></div>
-
-            <p>Type de série :</p>
-            <input name="type" type="radio" id="manga_type" value="MANGA" required>
-            <label for="manga_type">Manga</label>
-            <input name="type" type="radio" id="anime_type" value="ANIME">
-            <label for="anime_type">Animé</label>
-            <input name="type" type="radio" id="manwha_type" value="MANWHA">
-            <label for="manwha_type">Manwha</label>
-            <input name="type" type="radio" id="ln_type" value="LN">
-            <label for="ln_type">Light novel</label>
-            <input name="type" type="radio" id="la_type" value="LIVE_ACTION">
-            <label for="la_type">Live action</label>
-
-            <p>Où est ce que j'en suis :</p>
-            <input name="statut_moi" id="jaifini" type="radio" value="fini" required>
-            <label for="jaifini">J'ai terminé</label>
-            <input name="statut_moi" id="jaipasfini" type="radio" value="pasfini">
-            <label for="jaipasfini">Je n'ai pas terminé</label>
-            <input name="statut_moi" id="plustard" type="radio" value="plustard">
-            <label for="plustard">Pour plus tard</label>
-        </fieldset>
-        <fieldset>
-            <h2>Pour aller plus loin :</h2>
-            <input name="commentaire" type="text" placeholder="Laissez un commentaire">
-        </fieldset>
-        <fieldset>
-            <button type="submit">Ajouter</button>
-        </fieldset>
-    </form>
-
-   
+  <div class="glow" aria-hidden="true"></div>
+  <main>
+    <div class="badge"><span class="dot" aria-hidden="true"></span>En construction</div>
+    <h1>Quelque chose se prépare<span>.</span></h1>
+    <p>Mon site arrive bientôt. Revenez nous voir très prochainement.</p>
+    <div class="line" aria-hidden="true"></div>
+  </main>
 </body>
 </html>
