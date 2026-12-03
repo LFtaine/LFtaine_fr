@@ -1,10 +1,15 @@
+<?php
+
+include_once '../util/navbar.php';
+
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mini-jeux</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Mes projets</title>
+  <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
   <h1>Mini-jeux<span>.</span></h1>
@@ -17,7 +22,8 @@
   <canvas id="c" aria-label="Zone de jeu"></canvas>
   <p id="help"></p>
 
-<script src="script.js"></script>
 <a href="index.html">Retour</a>
 </body>
 </html>
+
+?>
