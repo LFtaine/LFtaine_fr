@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini-jeux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Mini-jeux<span>.</span></h1>
+  <div class="tabs" role="tablist" aria-label="Choix du jeu">
+    <button role="tab" data-game="snake" aria-selected="true">Snake</button>
+    <button role="tab" data-game="chomper" aria-selected="false">Chomper</button>
+    <button role="tab" data-game="flap" aria-selected="false">Flap</button>
+  </div>
+  <div id="hud" aria-live="polite"></div>
+  <canvas id="c" aria-label="Zone de jeu"></canvas>
+  <p id="help"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
