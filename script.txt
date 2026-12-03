@@ -1,4 +1,5 @@
-'use strict';
+()=>(function() {
+  'use strict';
 
   /* ---------- Base : canvas, scores, entrées ---------- */
   const W = 480, H = 480;
@@ -594,3 +595,4 @@
 
   select('snake');
   requestAnimationFrame(frame);
+}());
