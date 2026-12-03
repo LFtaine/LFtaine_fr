@@ -1,17 +1,14 @@
-<?php
-
-include_once '../util/navbar.php';
-
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mes projets</title>
-  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="/style/style.css">
 </head>
 <body>
+  <?php include_once __DIR__ . '/../util/navbar.php'; ?>
+
   <h1>Mini-jeux<span>.</span></h1>
   <div class="tabs" role="tablist" aria-label="Choix du jeu">
     <button role="tab" data-game="snake" aria-selected="true">Snake</button>
@@ -22,8 +19,6 @@ include_once '../util/navbar.php';
   <canvas id="c" aria-label="Zone de jeu"></canvas>
   <p id="help"></p>
 
-<a href="index.html">Retour</a>
+  <a href="/pages/index.php">Retour</a>
 </body>
 </html>
-
-?>
