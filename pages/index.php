@@ -9,7 +9,7 @@
 <body>
   <?php include_once __DIR__ . '/../util/navbar.php'; ?>
 
-  <h1>Bienvenue !<span>.</span></h1>
-  <a href="/pages/projects.php">Mini-jeux</a>
+  <h1>Bienvenue !</h1>
+  <a href="/pages/projects.php">Mes projets</a>
 </body>
 </html>
