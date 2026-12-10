@@ -20,5 +20,6 @@
   <p id="help"></p>
 
   <a href="/pages/index.php">Retour</a>
+  <script src="/js/games.js" defer></script>
 </body>
 </html>

@@ -5,4 +5,8 @@
     <li>
         <a href="/pages/projects.php">Projets</a>
     </li>
+    <li>
+        <a href="/pages/contact.php">Contact</a>
+
+    </li>
 </ul>
