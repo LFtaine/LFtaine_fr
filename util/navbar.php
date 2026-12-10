@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="/style/style.css">
 <ul>
     <li>
         <a href="/pages/index.php">Accueil</a>

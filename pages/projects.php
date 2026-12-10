@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mes projets</title>
-  <link rel="stylesheet" href="/style/style.css">
 </head>
 <body>
   <?php include_once __DIR__ . '/../util/navbar.php'; ?>
