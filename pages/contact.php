@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../util/auth.php'; ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
