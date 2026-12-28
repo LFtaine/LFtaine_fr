@@ -47,4 +47,16 @@ a { color: var(--bleu); text-underline-offset: 4px; }
 a:hover { color: var(--texte); }
 a:focus-visible { outline: 2px solid var(--bleu); outline-offset: 4px; }
 
-footer { padding-top: 1.5rem; padding-bottom: 1.5rem; border-top: 1px solid var(--bord); color: var(--doux); font-size: .88rem; }
+footer { padding-top: 1.5rem; padding-bottom: 1.5rem; border-top: 1px solid var(--bord); color: var(--doux); font-size: .88rem; } 
+h2 { margin: 2.5rem 0 1rem; color: var(--bleu); font-size: 1.3rem; }
+h3 { font-size: 1.05rem; }
+article { padding: .8rem 0; border-bottom: 1px solid var(--bord); }
+article p { margin: 0; }
+input, select { padding: .5rem .7rem; margin: 0 .5rem .5rem 0; font: inherit; color: var(--texte); background: var(--fond); border: 1px solid var(--bord); border-radius: 4px; }
+small { color: var(--doux); }
+
+.galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.galerie img { display: block; width: 100%; height: auto; border-radius: 4px; }
+figcaption { color: var(--doux); font-size: .9rem; }
+
+.vignette img { width: 7rem; height: auto; border-radius: 4px; }

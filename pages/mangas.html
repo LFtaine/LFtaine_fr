@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mangas et animés</title>
+  <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="qui_suis_je.html">Qui suis-je ?</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="interets.html" aria-current="page">Mes centres d’intérêts</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Mangas et animés</h1>
+    <p id="stats"></p>
+    <div class="galerie">
+      <figure><img src="../medias/images/usogui.svg" alt="Usogui"><figcaption>Usogui</figcaption></figure>
+      <figure><img src="../medias/images/aftergod.svg" alt="After God"><figcaption>After God</figcaption></figure>
+      <figure><img src="../medias/images/kagurabachi.svg" alt="Kagurabachi"><figcaption>Kagurabachi</figcaption></figure>
+    </div>
+    <p class="filtres">
+      <input id="q" type="search" placeholder="Rechercher un titre" aria-label="Rechercher un titre">
+      <select id="type" aria-label="Type">
+        <option value="">Tous les types</option><option value="manga">Manga</option><option value="anime">Animé</option><option value="live">Live action</option><option value="ln">Light novel</option><option value="manhwa">Manhwa</option>
+      </select>
+      <select id="etat" aria-label="Avancement">
+        <option value="">Tout avancement</option><option value="fini">Terminé</option><option value="cours">Commencé</option>
+      </select>
+      <select id="acq" aria-label="Acquisition">
+        <option value="">Toute acquisition</option><option value="❌">Possédée entièrement</option><option value="🔴">En cours d’acquisition</option><option value="🔶">À acheter</option><option value="non">Pas intéressé</option>
+      </select>
+      <select id="t" aria-label="Trier">
+        <option value="num">Ordre de ma liste</option><option value="inv">Ordre inverse</option><option value="az">Titre A → Z</option><option value="za">Titre Z → A</option>
+      </select></p>
+    <p id="nb" aria-live="polite"></p>
+    <ul id="liste"></ul>
+    <script src="../js/liste.js"></script>
+    <script src="../js/images.js"></script>
+    <script src="../js/mangas.js"></script>
+  </main>
+
+  <footer>
+    Site réalisé par Louis Fontaine - 2026 · <a href="mentions_legales.html">Mentions légales</a>
+  </footer>
+</body>
+</html>
